@@ -76,3 +76,36 @@ facility IDs were affected. The comparison is recorded in
 `outputs/changed-variable-comparison.csv`. This result supports the limited
 fictional planning check only; it does not resolve the quarantined legacy
 source or the missing source-inventory record for `service_zones`.
+
+## Part 6 — CRS and units
+
+The supplied CRS is EPSG:4326, which stores longitude and latitude in
+degrees, not metres. The facility-to-zone comparison needs no distance or
+area, so it was done in EPSG:4326 and no projected copy was created. If a
+later step needed distance or area, a separate projected copy in EPSG:32612
+(metres) would be saved as a new file and the originals left unchanged.
+
+A CRS must suit both the location and the measurement. A degree is not a
+fixed length: at about 52.25 N a degree of longitude is roughly 76 km but a
+degree of latitude is about 111 km, so distances and areas computed directly
+in degrees are distorted. A projected CRS such as UTM zone 12N (EPSG:32612)
+keeps distortion small only inside its area of use, so that area of use and
+its units must be checked before measuring.
+
+## Part 7/8/9 — evidence index
+
+- Result: `outputs/facility_zone_within.gpkg` (5 features; no unmatched
+  facility IDs).
+- Changed variable (predicate `within` to `intersects` only):
+  `outputs/facility_zone_intersects.gpkg` (5 features, same assignments);
+  comparison in `outputs/changed-variable-comparison.csv`. The change did not
+  affect the `conditional` decision.
+- Reproducible project with relative paths: `qgis-project-reproducible.qgz`.
+  The supplied `qgis-project.qgz` was preserved unchanged; earlier working
+  copies (`qgis-project-checked.qgz`, `qgis-project-final.qgz`,
+  `qgis-project-submission.qgz`, `Facility-zone.qgz`) are kept as history.
+- Accessible map: `outputs/facility-zone-map.pdf` (and `.png`) with a text
+  equivalent in `outputs/text-table-equivalent.md`.
+- Copies of `facility_zone_intersects.gpkg` and `service_zones_valid.gpkg` also
+  sit at the top level of the folder; the files in `outputs/` are the
+  evidence copies.

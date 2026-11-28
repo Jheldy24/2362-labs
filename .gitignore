@@ -4,3 +4,6 @@ __pycache__/
 *.py[cod]
 data/exports/
 *.gpkg-journal
+
+# Lab submission bundles are built for D2L, not tracked in the repo
+labs/*.zip

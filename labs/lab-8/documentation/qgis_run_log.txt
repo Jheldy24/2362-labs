@@ -1,0 +1,8 @@
+districts: 3 records, CRS EPSG:32612; buildings: 8 records, CRS EPSG:32612
+Validity check: valid districts=3, invalid=0, errors=0
+buildings_within_districts: rows=8; pairs=[('B1', 'D1'), ('B2', 'D1'), ('B3', 'D2'), ('B4', 'D3'), ('B5', 'D3'), ('B6', None), ('B7', None), ('B8', None)]
+buildings_intersects_districts: rows=10; pairs=[('B1', 'D1'), ('B2', 'D1'), ('B3', 'D2'), ('B4', 'D3'), ('B5', 'D3'), ('B6', 'D1'), ('B6', 'D2'), ('B7', 'D1'), ('B7', 'D3'), ('B8', None)]
+buildings_status map_class: B1=ASSIGNED_ONE_DISTRICT, B2=ASSIGNED_ONE_DISTRICT, B3=ASSIGNED_ONE_DISTRICT, B4=ASSIGNED_ONE_DISTRICT, B5=ASSIGNED_ONE_DISTRICT, B6=REVIEW_BOUNDARY_MULTIPLE, B7=REVIEW_BOUNDARY_MULTIPLE, B8=REVIEW_OUTSIDE_ALL
+buildings_needing_review: ['B6', 'B7', 'B8']
+Map export result code: 0 (0 = success)
+QGIS version: 3.44.14-Solothurn

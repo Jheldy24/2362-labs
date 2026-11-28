@@ -1,0 +1,28 @@
+{
+  "course": "AIDA 2362",
+  "week": 4,
+  "lab": "Week 4 Graded Lab 1",
+  "student": "Kiara",
+  "decision": "conditional",
+  "input_files": [
+    "facilities.geojson",
+    "service_zones.geojson",
+    "source_inventory.csv",
+    "metadata.json",
+    "source-audit.csv"
+  ],
+  "outputs": [
+    "outputs/facility_zone_within.gpkg",
+    "outputs/facility_zone_intersects.gpkg",
+    "outputs/service_zones_valid.gpkg",
+    "outputs/changed-variable-comparison.csv",
+    "outputs/facility-zone-map.pdf",
+    "outputs/facility-zone-map.png",
+    "outputs/text-table-equivalent.md",
+    "qgis-project-reproducible.qgz"
+  ],
+  "crs_and_units": "Stored in EPSG:4326 (longitude/latitude, degrees). No distance or area calculated. EPSG:32612 (metres) suggested if metric analysis is needed.",
+  "changed_variable": "Join attributes by location predicate: within (baseline) vs intersects. Both gave 5 features and identical zone assignments; decision unchanged.",
+  "privacy_and_governance_review": "Synthetic data only; no real people or sensitive locations. legacy_access_paths quarantined. Any community or Indigenous data would require the relevant Nation/community authority and locally specific protocols (OCAP is First Nations-specific; CARE is a complement).",
+  "ai_assistance_declared": true
+}

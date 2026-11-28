@@ -1,0 +1,9 @@
+demand_id,site_name,service_zone,demand_weight,x,y
+D01,West Transit Hub,West,60,370000,5800000
+D02,North Library,West,50,370600,5800500
+D03,Riverside Recreation Centre,North,45,372000,5800000
+D04,Central Community Hall,Central,70,373000,5800200
+D05,South Clinic,South,80,373800,5799400
+D06,East Library,East,55,375000,5800300
+D07,East Transit Terminal,East,65,375600,5800800
+D08,Hilltop Seniors Centre,North,40,372100,5801300

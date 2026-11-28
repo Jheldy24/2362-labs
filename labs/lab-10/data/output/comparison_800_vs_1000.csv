@@ -1,0 +1,7 @@
+building_id,building_name,easting,northing,dist_m,status_800,status_1000,changed,in_buf800_intersects,in_buf1000_intersects
+B1,Community Hall,510350,5810000,350.0,INSIDE_ON,INSIDE_ON,no,True,True
+B2,Library Annex,510000,5810650,650.0,INSIDE_ON,INSIDE_ON,no,True,True
+B3,Training Centre,509100,5810000,900.0,OUTSIDE,INSIDE_ON,"YES - flagged at 800 m, not at 1000 m",False,True
+B4,Equipment Store,510000,5808900,1100.0,OUTSIDE,OUTSIDE,no,False,False
+B5,Recreation Building,511400,5810000,1400.0,OUTSIDE,OUTSIDE,no,False,False
+B6,Remote Workshop,510000,5808300,1700.0,OUTSIDE,OUTSIDE,no,False,False

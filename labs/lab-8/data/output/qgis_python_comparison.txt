@@ -1,0 +1,4 @@
+within: QGIS rows=8, Python rows=8; pairs identical=True; only in QGIS=[]; only in Python=[]
+within: distinct buildings QGIS=8, Python=8; unmatched=['B6', 'B7', 'B8']; multiple matches=[]
+intersects: QGIS rows=10, Python rows=10; pairs identical=True; only in QGIS=[]; only in Python=[]
+intersects: distinct buildings QGIS=8, Python=8; unmatched=['B8']; multiple matches=['B6', 'B7']

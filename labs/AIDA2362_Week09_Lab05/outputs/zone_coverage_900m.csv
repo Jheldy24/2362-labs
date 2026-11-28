@@ -1,0 +1,6 @@
+service_zone,total_demand_weight,covered_demand_weight,uncovered_demand_weight,weighted_coverage_rate_pct
+Central,70,70,0,100.0
+East,120,120,0,100.0
+North,85,0,85,0.0
+South,80,0,80,0.0
+West,110,110,0,100.0

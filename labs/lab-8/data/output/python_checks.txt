@@ -1,0 +1,9 @@
+Python 3.13.18; geopandas 1.2.0; pandas 3.0.5
+Record counts: districts=3, buildings=8
+CRS: districts=EPSG:32612, buildings=EPSG:32612; units=metre
+Unique IDs: districts=True, buildings=True
+Missing values: districts=0, buildings=0
+Empty geometry: districts=0, buildings=0
+Invalid geometry: districts=0, buildings=0
+within: rows=8, distinct buildings=8, matched pairs=5, unmatched=['B6', 'B7', 'B8'], multiple matches=[]
+intersects: rows=10, distinct buildings=8, matched pairs=9, unmatched=['B8'], multiple matches=['B6', 'B7']

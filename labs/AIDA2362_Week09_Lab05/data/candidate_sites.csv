@@ -1,0 +1,5 @@
+candidate_id,candidate_name,eligibility_status,constraint_note,x,y
+C01,Recreation Annex,ELIGIBLE,Available for site review,372000,5800000
+C02,South Service Annex,ELIGIBLE,Available for site review,373800,5799400
+C03,Hilltop Library Annex,ELIGIBLE,Available for site review,372100,5801300
+C04,Private Storage Yard,INELIGIBLE,Site is not available for this project,372600,5800650
